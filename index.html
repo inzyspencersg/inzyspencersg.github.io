@@ -237,6 +237,9 @@ nav button[aria-selected=true],.seg button[aria-pressed=true]{background:var(--g
 details.week{border-color:var(--line);background:var(--panel)}
 details.week summary .p,details.records>summary,tr.tot td{color:var(--ink)}
 .cal .c.today{outline-color:var(--gold)}
+
+/* Earnings: four months plus Total must fit a phone */
+@media(max-width:480px){#earn .card{padding-left:10px;padding-right:10px}#earn table{font-size:13px}#earn th,#earn td{padding-left:3px;padding-right:3px}}
 </style></head>
 <body>
 <div class="wrap">
